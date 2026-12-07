@@ -26,7 +26,7 @@ jobs:
           channel: 'stable'
 
       - name: Ensure Android project files exist
-        run: flutter create --platforms=android .
+        run: flutter create --platforms=android --project-name jobs_internships_scholarships_app .
 
       - name: Install dependencies
         run: flutter pub get
